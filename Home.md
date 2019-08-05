@@ -18,7 +18,7 @@ N. more to list..
 Base project : NLP
 -Documentation is Up.
 -Common libs are installed and system setup Up..cheers
--Sample code for htmlpaser
+-Sample code for htmlparser
 -Sample code for splitting into token from html paragraphs
 
 Status as of 5-Aug-2019
